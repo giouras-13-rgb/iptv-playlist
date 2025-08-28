@@ -1,0 +1,22 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/ERT1_logo.png" group-title="Ελληνικά",ERT 1
+https://ert-live-bcbs15228.siliconweb.com/media/ert_1.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/63/ERT2_logo.png" group-title="Ελληνικά",ERT 2
+https://ert-live-bcbs15228.siliconweb.com/media/ert_2.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/ERT3_logo.png" group-title="Ελληνικά",ERT 3
+https://ert-live-bcbs15228.siliconweb.com/media/ert_3.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.ertflix.gr/wp-content/uploads/2020/06/ertflix-logo.png" group-title="Ελληνικά",ERT News
+https://ert-live-bcbs15228.siliconweb.com/media/ert_news.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.skaitv.gr/sites/all/themes/skai/logo.png" group-title="Ελληνικά",SKAI
+https://skai-live.siliconweb.com/media/skai.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.tvopen.gr/assets/images/logo_open.png" group-title="Ελληνικά",OPEN TV
+https://liveopencloud.siliconweb.com/media/open.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.action24.gr/wp-content/uploads/2022/01/action24-logo.png" group-title="Ελληνικά",Action24
+https://action24.siliconweb.com/live/action24.m3u8
